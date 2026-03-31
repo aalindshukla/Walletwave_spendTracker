@@ -1,0 +1,39 @@
+name: spend_cube
+description: A Flutter expense tracking app that categorizes expenses from bank SMS
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  intl: ^0.18.1
+  telephony: ^0.2.0
+  permission_handler: ^11.0.1
+  fl_chart: ^0.65.0
+  shared_preferences: ^2.2.2
+  flutter_local_notifications: ^17.0.0
+  google_fonts: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/app_icon.png
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: false
+  image_path: "assets/images/app_icon.png"
+  min_sdk_android: 21

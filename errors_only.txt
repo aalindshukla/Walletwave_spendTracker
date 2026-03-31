@@ -1,0 +1,55 @@
+﻿  error - services\sms_service.dart:104:23 - The expression doesn't evaluate to a function, so it can't be invoked. - invocation_of_non_function_expression
+  error - services\sms_service.dart:105:43 - Expected to find ')'. - expected_token
+  error - services\sms_service.dart:105:48 - Expected an identifier. - missing_identifier
+  error - services\sms_service.dart:105:50 - Expected an identifier. - missing_identifier
+  error - services\sms_service.dart:105:51 - Expected to find ','. - expected_token
+  error - services\sms_service.dart:105:51 - Undefined name 's'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - services\sms_service.dart:105:53 - Undefined name 'on'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - services\sms_service.dart:105:55 - Expected to find ')'. - expected_token
+  error - services\sms_service.dart:105:107 - Expected to find ';'. - expected_token
+  error - services\sms_service.dart:105:108 - Expected to find ';'. - expected_token
+  error - services\sms_service.dart:105:109 - Unterminated string literal. - unterminated_string_literal
+  error - services\sms_service.dart:106:22 - Expected to find ';'. - expected_token
+  error - services\sms_service.dart:106:27 - Expected an identifier. - missing_identifier
+  error - services\sms_service.dart:106:27 - Expected to find ';'. - expected_token
+  error - services\sms_service.dart:106:27 - Unexpected text ';'. Try removing the text. - unexpected_token
+  error - services\sms_service.dart:107:5 - Expected an identifier. - missing_identifier
+  error - services\sms_service.dart:107:5 - Unexpected text ';'. Try removing the text. - unexpected_token
+  error - services\sms_service.dart:117:23 - The expression doesn't evaluate to a function, so it can't be invoked. - invocation_of_non_function_expression
+  error - services\sms_service.dart:118:43 - Expected to find ')'. - expected_token
+  error - services\sms_service.dart:118:48 - Expected an identifier. - missing_identifier
+  error - services\sms_service.dart:118:50 - Expected an identifier. - missing_identifier
+  error - services\sms_service.dart:118:51 - Expected to find ','. - expected_token
+  error - services\sms_service.dart:118:51 - Undefined name 's'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - services\sms_service.dart:118:53 - Undefined name 'on'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - services\sms_service.dart:118:55 - Expected to find ')'. - expected_token
+  error - services\sms_service.dart:118:105 - Expected to find ';'. - expected_token
+  error - services\sms_service.dart:118:106 - Expected to find ';'. - expected_token
+  error - services\sms_service.dart:118:107 - Unterminated string literal. - unterminated_string_literal
+  error - services\sms_service.dart:119:22 - Expected to find ';'. - expected_token
+  error - services\sms_service.dart:119:27 - Expected an identifier. - missing_identifier
+  error - services\sms_service.dart:119:27 - Expected to find ';'. - expected_token
+  error - services\sms_service.dart:119:27 - Unexpected text ';'. Try removing the text. - unexpected_token
+  error - services\sms_service.dart:120:5 - Expected an identifier. - missing_identifier
+  error - services\sms_service.dart:120:5 - Unexpected text ';'. Try removing the text. - unexpected_token
+  error - services\sms_service.dart:130:28 - The expression doesn't evaluate to a function, so it can't be invoked. - invocation_of_non_function_expression
+  error - services\sms_service.dart:131:48 - Expected to find ')'. - expected_token
+  error - services\sms_service.dart:131:53 - Expected an identifier. - missing_identifier
+  error - services\sms_service.dart:131:55 - Expected an identifier. - missing_identifier
+  error - services\sms_service.dart:131:56 - Expected to find ','. - expected_token
+  error - services\sms_service.dart:131:56 - Undefined name 's'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - services\sms_service.dart:131:58 - Undefined name 'on'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - services\sms_service.dart:131:60 - Expected to find ')'. - expected_token
+  error - services\sms_service.dart:131:82 - Expected to find ';'. - expected_token
+  error - services\sms_service.dart:131:83 - Expected to find ';'. - expected_token
+  error - services\sms_service.dart:131:84 - Unterminated string literal. - unterminated_string_literal
+  error - services\sms_service.dart:132:22 - Expected to find ';'. - expected_token
+  error - services\sms_service.dart:132:27 - Expected an identifier. - missing_identifier
+  error - services\sms_service.dart:132:27 - Expected to find ';'. - expected_token
+  error - services\sms_service.dart:132:27 - Unexpected text ';'. Try removing the text. - unexpected_token
+  error - services\sms_service.dart:133:5 - Expected an identifier. - missing_identifier
+  error - services\sms_service.dart:133:5 - Unexpected text ';'. Try removing the text. - unexpected_token
+warning - screens\analytics_screen.dart:255:13 - The value of the local variable 'currentIndex' isn't used. Try removing the variable or using it. - unused_local_variable
+warning - services\sms_service.dart:106:7 - The label 'caseSensitive' isn't used. Try removing the label, or using it in either a 'break' or 'continue' statement. - unused_label
+warning - services\sms_service.dart:119:7 - The label 'caseSensitive' isn't used. Try removing the label, or using it in either a 'break' or 'continue' statement. - unused_label
+warning - services\sms_service.dart:132:7 - The label 'caseSensitive' isn't used. Try removing the label, or using it in either a 'break' or 'continue' statement. - unused_label
